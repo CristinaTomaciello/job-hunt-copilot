@@ -224,3 +224,5 @@ __marimo__/
 
 # dati personali (CV, database)
 data/
+
+.DS_Store
